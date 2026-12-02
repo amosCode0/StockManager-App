@@ -157,6 +157,10 @@ https://github.com/user-attachments/assets/243c537f-bf5a-4581-971a-79afe3440a33
 - Live inventory updates across connected devices.
 - Multiple employees working simultaneously.
 
+##Database
+  <img width="1728" height="289" alt="Screenshot 2026-12-02 163313" src="https://github.com/user-attachments/assets/5b05ec9b-c2e7-44aa-a56f-cca6f8727fb5" />
+
+
 ### 07 — Personalization & Accessibility
 
 - Mobile and desktop compatibility.
